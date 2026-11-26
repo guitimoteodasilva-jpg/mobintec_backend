@@ -74,7 +74,7 @@ ORIGENS = [
     origem.strip()
     for origem in os.getenv(
         "ALLOWED_ORIGIN",
-        "https://pedraoalvess.github.io",
+        "https://guitimoteodasilva-jpg.github.io,https://pedraoalvess.github.io",
     ).split(",")
     if origem.strip()
 ]
